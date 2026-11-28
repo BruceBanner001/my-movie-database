@@ -1,0 +1,94 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_051801",
+    "timestamp": "29 November 2026 05:20 AM (IST)",
+    "showID": 1031,
+    "showName": "My Strange Hero",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1031.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Dec 10, 2018 - Feb  4, 2019",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Bok Soo is Back",
+                "Bok-Soo's Back",
+                "Boksooga Dolawadda",
+                "Il mio strano eroe",
+                "Meu Estranho Herói",
+                "Revenge Has Returned",
+                "Revenge is Back",
+                "Revenge Returns",
+                "Мой странный герой",
+                "ボクスが帰ってきた",
+                "福秀回來了"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "35 mins",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "When Kang Bok-Su (Yoo Seung-Ho) was a high school student, he was falsely accused of committing violence and kicked out of school. This was caused by his first love Son Soo-Jeong (Cho Bo-Ah) and a male student Oh Se-Ho.\n\nKang Bok-Su is a now an adult, but his life has not gone smoothly. To get revenge on Son Soo-Jeong and Oh Se-Ho, he returns to the same high school as a student. The environment at the school has changed and Kang Bok-Su gets involved in unexpected cases.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Park Seon Ho",
+                "Ham Joon Ho"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Student-Teacher Relationship",
+                "Corruption",
+                "Second Chance Romance",
+                "Nice Male Lead",
+                "Wrongfully Accused",
+                "Revenge",
+                "High School",
+                "Love/Hate Relationship",
+                "Smart Female Lead",
+                "Student Male Lead"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 3,
+                "Support Role": 40,
+                "Guest Role": 21,
+                "Composer": 1,
+                "Director": 2,
+                "Martial Arts Director": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Monday",
+                "Tuesday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}

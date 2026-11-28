@@ -1,0 +1,84 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_051801",
+    "timestamp": "29 November 2026 05:20 AM (IST)",
+    "showID": 1023,
+    "showName": "Missing You",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1023.jpg",
+            "source": "asianwiki (Fallback: mydramalist)"
+        },
+        "releaseDate": {
+            "value": "November 07, 2012",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Bogoshibda",
+                "I Miss You",
+                "Sinto Sua Falta",
+                "Я скучаю по тебе"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "1 hr. 5 min.",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Han Jung Woo befriends Lee Seo Yeon, the daughter of a murderer.",
+            "source": "asianwiki (Fallback: mydramalist)"
+        },
+        "director": {
+            "value": [
+                "Park Jae Bum"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Sexual Assault",
+                "Love Triangle",
+                "First Love",
+                "Double Identity",
+                "Nice Male Lead",
+                "School Bullying",
+                "Childish Male Lead",
+                "Mad Dog",
+                "Love At First Sight",
+                "Rape"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 3,
+                "Support Role": 25,
+                "Guest Role": 13,
+                "Director": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Wednesday",
+                "Thursday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki (Fallback: mydramalist)",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki (Fallback: mydramalist)",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
