@@ -1,0 +1,85 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_052307",
+    "timestamp": "29 November 2026 05:26 AM (IST)",
+    "showID": 1081,
+    "showName": "Monster",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1081.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Mar 28, 2016 - Sep 20, 2016",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Monseuteo",
+                "Monstro",
+                "Pokkoon",
+                "Tyrant"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "1 hr. 3 min.",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Drama series depicts the story of a man from the 1997 financial crisis to the present days.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Joo Sung Woo"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Power Struggle",
+                "Revenge",
+                "Blindness",
+                "Soap Opera",
+                "Murder",
+                "Manager Supporting Character",
+                "Death Of A Stepfather",
+                "Death Of A Brother",
+                "Death Of A Mother",
+                "Heir Male Lead"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 4,
+                "Support Role": 50,
+                "Guest Role": 45,
+                "Composer": 1,
+                "Director": 1,
+                "Screenwriter": 2
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Monday",
+                "Tuesday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
