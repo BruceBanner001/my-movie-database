@@ -1,0 +1,83 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_060715",
+    "timestamp": "29 November 2026 06:12 AM (IST)",
+    "showID": 1293,
+    "showName": "Orange Marmalade",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1293.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "May 15, 2015 - Jul 24, 2015",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Marmelada de Laranja",
+                "Orenji Mamalleideu",
+                "Orenji Mamalreideu",
+                "Апельсиновый мармелад"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "50 mins",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "300 years ago, humans and vampires finalized a peace treaty, but they still do not get along well with each other.\n\nIn the present day, Jae-Min (Yeo Jin-Goo) is a popular high school student. He falls in love with transfer student Baek Ma-Ri. Baek Ma-Ri though hides her true identity as a vampire.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Lee Hyung Min",
+                "Choi Sung Bum"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Interspecies Romance",
+                "Music",
+                "High School",
+                "First Love",
+                "Adapted From A Webtoon",
+                "Love Triangle",
+                "Flashback To Past",
+                "Male Chases Female First",
+                "Hidden Identity",
+                "Nice Female Lead"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 3,
+                "Support Role": 16,
+                "Guest Role": 14,
+                "Director": 2
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Friday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
