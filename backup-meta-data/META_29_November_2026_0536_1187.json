@@ -1,0 +1,92 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_053624",
+    "timestamp": "29 November 2026 05:40 AM (IST)",
+    "showID": 1187,
+    "showName": "Hello, Me!",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1187.jpg",
+            "source": "asianwiki (Fallback: mydramalist)"
+        },
+        "releaseDate": {
+            "value": "Feb 17, 2021 - Apr  8, 2021",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Annyeong? Naya!",
+                "Hello",
+                "It's Me!",
+                "Me !",
+                "Hello? It's Me!",
+                "Hi?",
+                "Hi? It's Me",
+                "Olá? Sou Eu!",
+                "Привет? Это я!",
+                "こんにちは？それは私！",
+                "你好？ 是我！"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "1 hr. 10 min.",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Ban Ha-Ni (Choi Gang-Hee) is 37-years-old and a single woman. She holds a temporary position at work, which makes her nervous that she might get fired. She is generally servile and timid. Considering her current state, she does not want to be single. One day, 17-year-old Ban Ha-Ni (Lee Re) from the past comes to 37-year-old Ban Ha-Ni. 17-year-old Ban Ha-Ni is totally different from her older self. The younger Ban Ha-Ni is bright and optimistic.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Lee Hyeon Seok"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Hardworking Female Lead",
+                "Time Travel",
+                "Adapted From A Novel",
+                "Nice Female Lead",
+                "Male Chases Female First",
+                "Unlucky Female Lead",
+                "Airhead Male Lead",
+                "Mother-Daughter Relationship",
+                "Older Woman/Younger Man",
+                "Character Development"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 4,
+                "Support Role": 28,
+                "Guest Role": 50,
+                "Composer": 1,
+                "Director": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Wednesday",
+                "Thursday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki (Fallback: mydramalist)",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
