@@ -1,0 +1,84 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_070026",
+    "timestamp": "29 November 2026 07:00 AM (IST)",
+    "showID": 1403,
+    "showName": "Miss Korea",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1403.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Dec 18, 2013 - Feb 26, 2014",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Miseukoria",
+                "Мисс Корея"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "60 mins",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Set in the year 1997. A cosmetics company is in bad financial shape. To save the company, Hyung-Joon (Lee Sun-Kyun) and other employees try to make Ji-Young (Lee Yeon-Hee) into Miss Korea. Back in their high school days, Ji-Young was the most beautiful student. She now works as an elevator girl.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Kwon Seok Jang"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Beauty Pageant",
+                "Competition",
+                "1990s",
+                "First Love",
+                "IMF Crisis",
+                "Desperate Male Lead",
+                "Male Chases Female First",
+                "Ex-couple Relationship",
+                "Hidden Agenda",
+                "Emotionally Strong Female Lead"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 5,
+                "Support Role": 27,
+                "Guest Role": 7,
+                "Chief Producer": 1,
+                "Composer": 1,
+                "Director": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Wednesday",
+                "Thursday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
