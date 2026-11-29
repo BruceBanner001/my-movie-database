@@ -17,8 +17,8 @@ on:
         required: false
         default: ""
   schedule:
-    # Triggers at 6:30 PM UTC (12:00 AM IST) on the 28th, 29th, 30th, and 31st of every month
-    - cron: "30 18 28-31 * *"
+   # Triggers at 2:00 AM UTC (7:30 AM IST) strictly on the 1st of every month
+    - cron: "0 2 1 * *"
 
 # PREVENT CONFLICTS: Only one run sequence can edit the database at a time
 concurrency:
