@@ -1,0 +1,83 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_054129",
+    "timestamp": "29 November 2026 05:48 AM (IST)",
+    "showID": 1216,
+    "showName": "The Empire of Gold",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1216.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Jul  1, 2013 - Sep 17, 2013",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Empire of Gold",
+                "Hwanggeumui Jegoog",
+                "The Golden Empire",
+                "Golden Empire"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "1 hr. 3 min.",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Set over a period of 20 years from the 1990's, \"Golden Empire\" follows a family as the family members vie for the top position.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Jo Nam Gook"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Power Struggle",
+                "Revenge",
+                "Workplace Politics",
+                "Greed",
+                "Older Woman/Younger Man",
+                "Murder",
+                "Family"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 3,
+                "Support Role": 21,
+                "Guest Role": 4,
+                "Composer": 1,
+                "Director": 1,
+                "Producer": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Monday",
+                "Tuesday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}

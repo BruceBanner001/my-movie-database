@@ -1,0 +1,93 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_054129",
+    "timestamp": "29 November 2026 05:56 AM (IST)",
+    "showID": 1233,
+    "showName": "From Now On, Showtime!",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1233.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Apr 23, 2022 - Jun 12, 2022",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "A Partir de Agora",
+                "Hora do Show!",
+                "From Now",
+                "Showtime!",
+                "Jigeumbuteo Showtime!",
+                "Jigeumbuteo Syotaim!",
+                "Showtime Begins!",
+                "С этого момента время для шоу!",
+                "Шоу починається!",
+                "وقت العرض",
+                "지금부터 쇼타임!"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "1 hr. 13 min.",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Cha Cha-Woong (Park Hae-Jin) is one of the most popular magicians, with his magical like skills in performing tricks. He performs live on stage and on television. He has a handsome appearance, but often makes biting remarks. He also has a secret ability, which is that he can see ghosts and communicate with them. Cha Cha-Woong is not afraid of the ghosts and he even tells them what to do. With his unusual skill set, he becomes involved with a female police officer, who is enthusiastic with her work. They try to solve cases together with the help of the ghosts. Meanwhile, Cha Cha-Woong and the police officer's relationship also develops romantically.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Lee Hyung Min",
+                "Jung Sang Hee"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Supernatural",
+                "Ghost",
+                "Investigation",
+                "Police Officer Female Lead",
+                "Slow Burn Romance",
+                "Ghost Supporting Character",
+                "Enemies To Lovers",
+                "Ghost-seeing Male Lead",
+                "Character Development",
+                "Magician Male Lead"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 3,
+                "Support Role": 20,
+                "Guest Role": 88,
+                "Composer": 1,
+                "Director": 2,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Saturday",
+                "Sunday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
