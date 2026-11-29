@@ -1,0 +1,84 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_070537",
+    "timestamp": "29 November 2026 07:06 AM (IST)",
+    "showID": 1459,
+    "showName": "My Sassy Girl",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1459.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "May 29, 2017 - Jul 18, 2017",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Garota Atrevida",
+                "Yeopgijeogin Geunyeo",
+                "فتاتي الوقحة"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "30 mins",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Set in the Joseon Dynasty period, a romance takes place between cold-hearted  \nGyun-Woo (Joo Won) and Princess Hyemyung who causes troubles.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Oh Jin Suk"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Joseon Dynasty",
+                "Sassy Female Lead",
+                "Love/Hate Relationship",
+                "Nice Male Lead",
+                "Royalty",
+                "Princess Female Lead",
+                "Political",
+                "Historical Fiction",
+                "Smart Male Lead",
+                "Pre-Produced"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 4,
+                "Support Role": 31,
+                "Guest Role": 12,
+                "Composer": 1,
+                "Director": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Monday",
+                "Tuesday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
