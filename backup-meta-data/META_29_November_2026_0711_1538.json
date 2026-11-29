@@ -1,0 +1,83 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_071140",
+    "timestamp": "29 November 2026 07:16 AM (IST)",
+    "showID": 1538,
+    "showName": "Wonderful Life",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1538.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Mar  7, 2005 - Apr 26, 2005",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Wondeopool Laipeu",
+                "Wondeopul Raipeu"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "1 hr. 4 min.",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Wonderful Lifeis the story of two young college students who accidentally become parents because of the one-night stand they had during vacation. They then get married.\n\nep. 1-16 Plot Synopsis",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Lee Chang Han"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "One-night Stand",
+                "Shotgun Wedding",
+                "Contract Relationship",
+                "Pregnancy",
+                "Bickering Mains' Relationship",
+                "Family Relationship",
+                "Poor Female Lead",
+                "Love Square",
+                "Love/Hate Relationship",
+                "Rich Man/Poor Woman"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 4,
+                "Support Role": 10,
+                "Guest Role": 1,
+                "Chief Producer": 1,
+                "Director": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Monday",
+                "Tuesday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}

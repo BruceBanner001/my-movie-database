@@ -1,0 +1,87 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_071140",
+    "timestamp": "29 November 2026 07:16 AM (IST)",
+    "showID": 1540,
+    "showName": "Apgujeong Midnight Sun",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1540.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Oct  6, 2014 - May 15, 2015",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Apgujeong Baekya",
+                "Night in Apgujeong",
+                "Sonjit",
+                "손짓"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "35 mins",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Whether a man and a woman become lovers or enemies depends on a fateful encounter. Revolving around work life at a TV network, this story is about young people who believe in destiny.",
+            "source": "asianwiki (Fallback: mydramalist)"
+        },
+        "director": {
+            "value": [
+                "Bae Han Chul"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Death",
+                "Orphan Female Lead",
+                "Multiple Mains",
+                "Multiple Couples",
+                "Evil Parent",
+                "Antiheroine Female Lead",
+                "Manipulative Female Lead",
+                "Soap Opera",
+                "Family Relationship",
+                "Loneliness"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 5,
+                "Support Role": 26,
+                "Guest Role": 20,
+                "Director": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki (Fallback: mydramalist)",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}

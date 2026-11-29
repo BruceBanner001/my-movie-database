@@ -1,0 +1,82 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261129_071140",
+    "timestamp": "29 November 2026 07:16 AM (IST)",
+    "showID": 1541,
+    "showName": "Golden Pouch",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1541.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Nov 14, 2016 - May 30, 2017",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Golden Pocket",
+                "Hwanggeumjoomeoni"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "35 mins",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "When Han Suk-Hoon (Jin Yi-Han) was little, he was adopted by a family in the United States. He returns to Korea as an adult and works as an excellent surgeon, but he falls into a bottomless pit. He succeeds as a dumpling master.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Kim Dae Jin"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Older Man/Younger Woman",
+                "Birth Secret",
+                "Multiple Couples",
+                "Love Triangle",
+                "Family"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 4,
+                "Support Role": 26,
+                "Guest Role": 16,
+                "Composer": 1,
+                "Director": 1,
+                "Producer": 1,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
