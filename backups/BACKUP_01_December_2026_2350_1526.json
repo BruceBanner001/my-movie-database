@@ -1,0 +1,31 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261201_235044",
+    "timestamp": "01 December 2026 11:57 PM (IST)",
+    "backupType": "partial_diff",
+    "showID": 1526,
+    "showName": "My Liberation Notes",
+    "releasedYear": 2022,
+    "updatedDetails": "Category, Again Watched Dates Updated",
+    "changedFields": {
+        "genres": {
+            "old": [
+                "Melodrama",
+                "Family",
+                "Drama"
+            ],
+            "new": [
+                "Melodrama",
+                "Family",
+                "Drama",
+                "Romance"
+            ]
+        },
+        "againWatchedDates": {
+            "old": [],
+            "new": [
+                "09-11-2026"
+            ]
+        }
+    }
+}

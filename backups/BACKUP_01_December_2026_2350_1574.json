@@ -1,0 +1,32 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261201_235044",
+    "timestamp": "02 December 2026 12:01 AM (IST)",
+    "backupType": "partial_diff",
+    "showID": 1574,
+    "showName": "See You at Work Tomorrow!",
+    "releasedYear": 2026,
+    "updatedDetails": "Category, Again Watched Dates Updated",
+    "changedFields": {
+        "genres": {
+            "old": [
+                "Melodrama",
+                "Business",
+                "Romance"
+            ],
+            "new": [
+                "Melodrama",
+                "Business",
+                "Romance",
+                "Workplace Romance"
+            ]
+        },
+        "againWatchedDates": {
+            "old": [],
+            "new": [
+                "01-11-2026",
+                "26-11-2026"
+            ]
+        }
+    }
+}

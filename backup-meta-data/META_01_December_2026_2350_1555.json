@@ -1,0 +1,85 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261201_235044",
+    "timestamp": "01 December 2026 11:59 PM (IST)",
+    "showID": 1555,
+    "showName": "Big Issue",
+    "fetchedFields": {
+        "showImage": {
+            "value": "1555.jpg",
+            "source": "asianwiki"
+        },
+        "releaseDate": {
+            "value": "Mar  6, 2019 - May  2, 2019",
+            "source": "mydramalist"
+        },
+        "otherNames": {
+            "value": [
+                "Bigishoo",
+                "bikisyoo",
+                "Grande Problema",
+                "Большая проблема"
+            ],
+            "source": "mydramalist"
+        },
+        "Duration": {
+            "value": "35 mins",
+            "source": "mydramalist"
+        },
+        "synopsis": {
+            "value": "Set within the frenzy world of the paparazzi media. Due to a photograph, Han Seok-Joo (Joo Jin-Mo) loses everything, including his job as a photographer for a top newspaper and his family. Ji Soo-Hyun (Han Ye-Seul) is the notorious chief editor of a paparazzi group. She hires the man to become a paparazzi photographer.",
+            "source": "asianwiki"
+        },
+        "director": {
+            "value": [
+                "Park Soo Jin",
+                "Lee Dong Hun"
+            ],
+            "source": "mydramalist"
+        },
+        "tags": {
+            "value": [
+                "Badass Female Lead",
+                "Photography",
+                "Investigation",
+                "Boss-Employee Relationship",
+                "Emotionally Strong Female Lead",
+                "Difficult Adulthood",
+                "News Industry",
+                "Workplace Setting",
+                "Paparazzi Male Lead",
+                "Ex-spouse Relationship"
+            ],
+            "source": "mydramalist"
+        },
+        "cast": {
+            "value": {
+                "Main Role": 4,
+                "Support Role": 33,
+                "Guest Role": 73,
+                "Director": 2,
+                "Screenwriter": 1
+            },
+            "source": "mydramalist"
+        },
+        "airedOn": {
+            "value": [
+                "Wednesday",
+                "Thursday"
+            ],
+            "source": "mydramalist"
+        }
+    },
+    "sitePriorityUsed": {
+        "showImage": "asianwiki",
+        "releaseDate": "mydramalist",
+        "otherNames": "mydramalist",
+        "Duration": "mydramalist",
+        "synopsis": "asianwiki",
+        "director": "mydramalist",
+        "tags": "mydramalist",
+        "cast": "mydramalist",
+        "network": null,
+        "airedOn": "mydramalist"
+    }
+}
