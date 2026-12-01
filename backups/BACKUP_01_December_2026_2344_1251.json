@@ -1,0 +1,33 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261201_234407",
+    "timestamp": "01 December 2026 11:47 PM (IST)",
+    "backupType": "partial_diff",
+    "showID": 1251,
+    "showName": "Welcome to Samdal-ri",
+    "releasedYear": 2023,
+    "updatedDetails": "Category, Again Watched Dates Updated",
+    "changedFields": {
+        "genres": {
+            "old": [
+                "Drama",
+                "Life",
+                "Friendship",
+                "Melodrama"
+            ],
+            "new": [
+                "Drama",
+                "Life",
+                "Friendship",
+                "Melodrama",
+                "Romance"
+            ]
+        },
+        "againWatchedDates": {
+            "old": [],
+            "new": [
+                "03-10-2026"
+            ]
+        }
+    }
+}

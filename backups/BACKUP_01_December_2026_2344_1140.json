@@ -1,0 +1,27 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261201_234407",
+    "timestamp": "01 December 2026 11:46 PM (IST)",
+    "backupType": "partial_diff",
+    "showID": 1140,
+    "showName": "Hotel del Luna",
+    "releasedYear": 2019,
+    "updatedDetails": "Again Watched Dates Updated",
+    "changedFields": {
+        "againWatchedDates": {
+            "old": [
+                "10-10-2023",
+                "21-09-2024",
+                "30-07-2025",
+                "17-11-2025"
+            ],
+            "new": [
+                "10-10-2023",
+                "21-09-2024",
+                "30-07-2025",
+                "17-11-2025",
+                "02-11-2026"
+            ]
+        }
+    }
+}

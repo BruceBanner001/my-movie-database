@@ -1,0 +1,31 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261201_234407",
+    "timestamp": "01 December 2026 11:46 PM (IST)",
+    "backupType": "partial_diff",
+    "showID": 1183,
+    "showName": "Good Job",
+    "releasedYear": 2022,
+    "updatedDetails": "Category, Again Watched Dates Updated",
+    "changedFields": {
+        "genres": {
+            "old": [
+                "Detective",
+                "Rich Guy",
+                "Romance",
+                "Fantasy"
+            ],
+            "new": [
+                "Rich Guy",
+                "Drama",
+                "Investigation"
+            ]
+        },
+        "againWatchedDates": {
+            "old": [],
+            "new": [
+                "15-11-2026"
+            ]
+        }
+    }
+}

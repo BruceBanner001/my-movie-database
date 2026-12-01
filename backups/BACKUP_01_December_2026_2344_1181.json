@@ -1,0 +1,42 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261201_234407",
+    "timestamp": "01 December 2026 11:46 PM (IST)",
+    "backupType": "partial_diff",
+    "showID": 1181,
+    "showName": "Reunited Worlds",
+    "releasedYear": 2017,
+    "updatedDetails": "Category, Again Watched Dates Updated",
+    "changedFields": {
+        "genres": {
+            "old": [
+                "Melodrama",
+                "Comedy",
+                "Romance",
+                "Supernatural",
+                "Sad Ending"
+            ],
+            "new": [
+                "Melodrama",
+                "Comedy",
+                "Romance",
+                "Supernatural",
+                "Sad Ending",
+                "Friendship"
+            ]
+        },
+        "againWatchedDates": {
+            "old": [
+                "06-03-2024",
+                "09-09-2024",
+                "15-11-2025"
+            ],
+            "new": [
+                "06-03-2024",
+                "09-09-2024",
+                "15-11-2025",
+                "12-11-2026"
+            ]
+        }
+    }
+}

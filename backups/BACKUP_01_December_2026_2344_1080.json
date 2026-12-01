@@ -1,0 +1,33 @@
+{
+    "scriptVersion": "v12.1.2",
+    "runID": "RUN_20261201_234407",
+    "timestamp": "01 December 2026 11:45 PM (IST)",
+    "backupType": "partial_diff",
+    "showID": 1080,
+    "showName": "Coffee Prince",
+    "releasedYear": 2007,
+    "updatedDetails": "Category, Again Watched Dates Updated",
+    "changedFields": {
+        "genres": {
+            "old": [
+                "Comedy",
+                "Romance"
+            ],
+            "new": [
+                "Comedy",
+                "Romance",
+                "Rich Guy",
+                "Hidden Identity"
+            ]
+        },
+        "againWatchedDates": {
+            "old": [
+                "11-10-2024"
+            ],
+            "new": [
+                "11-10-2024",
+                "27-10-2026"
+            ]
+        }
+    }
+}
